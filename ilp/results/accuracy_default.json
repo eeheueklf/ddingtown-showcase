@@ -1,0 +1,35 @@
+{
+  "cases": 1000,
+  "maxTotal": 5000,
+  "seed": 7,
+  "ilpMeanMs": 0.4936,
+  "node": "v22.18.0",
+  "heuristic": {
+    "optimalMatchRate": 50.6,
+    "meanGapPct": 9.8844,
+    "maxGapPct": 128.0303,
+    "totalProfitRatioPct": 89.42,
+    "negativeProfit": 1,
+    "meanMs": 0.5375,
+    "aboveIlp": 0,
+    "reportedNetProfitMismatch": 24,
+    "reportedUnderstatementMean": 5917,
+    "infeasiblePlans": 49
+  },
+  "latencies": {
+    "heuristic": {
+      "mean": 0.537,
+      "p50": 0.111,
+      "p95": 3.404,
+      "p99": 7.36,
+      "max": 18.802
+    },
+    "ilp": {
+      "mean": 0.494,
+      "p50": 0.411,
+      "p95": 1.025,
+      "p99": 1.921,
+      "max": 5.181
+    }
+  }
+}

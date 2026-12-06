@@ -1,0 +1,21 @@
+{
+  "name": "ddingtown-crafting-ilp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "게임 아이템 제작 조합을 정수계획법(ILP)으로 풀어 최대 수익 조합을 찾는 계산 엔진과 검증 벤치마크",
+  "type": "module",
+  "scripts": {
+    "bench:accuracy": "tsx bench/accuracy.ts",
+    "bench:bf": "tsx bench/ilp-vs-bf.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "javascript-lp-solver": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tinybench": "^6.2.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
