@@ -59,7 +59,7 @@ ILP 결과는 게임 규칙 시뮬레이션(`simulatePlan`)으로 다시 평가�
 
 ### 완전탐색과 비교
 
-무작위 입력 **500건에서 ILP 결과가 완전탐색(brute force) 최적해와 모두 일치**했습니다 (`npm run bench:bf`).
+무작위 입력 **500건에서 ILP 결과가 완전탐색(brute force) 최적해와 모두 일치**합니다. 회귀 케이스와 함께 테스트로 확인합니다 (`npm test`).
 
 ### 실행 시간 (Node v22, Windows x64)
 
@@ -86,7 +86,7 @@ cd ilp
 npm install
 npm run bench:accuracy                          # 기본 조건 1,000건
 npm run bench:accuracy -- 1000 --free-subs --mode=all
-npm run bench:bf                                # 완전탐색 500건 비교
+npm test                                        # 회귀 케이스 + 완전탐색 500건 비교
 npm run bench:scale                             # 재고 크기별 실행 시간
 ```
 
@@ -99,10 +99,10 @@ src/
   data/           레시피·재료 데이터
 bench/
   accuracy.ts     기존 방식 vs ILP 정확도·시간
-  ilp-vs-bf.ts    완전탐색 500건 비교
   brute-force.ts  완전탐색 구현
   scale.ts        재고 크기별 실행 시간
   inputs.ts       시드 고정 무작위 입력
+test/             회귀 케이스 + 완전탐색 500건 비교 (npm test)
 docs/model.md     모델 설명
 results/          측정 결과
 ```

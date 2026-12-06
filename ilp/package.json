@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "bench:accuracy": "tsx bench/accuracy.ts",
-    "bench:bf": "tsx bench/ilp-vs-bf.ts",
+    "test": "tsx --test test/*.test.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
